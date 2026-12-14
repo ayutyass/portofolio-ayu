@@ -68,6 +68,7 @@
             height: 150px;
             border-radius: 50%;   
             object-fit: cover;
+            object-position: center 0%;
             margin-bottom: 20px;
         }
 
@@ -101,4 +102,38 @@
             width: 120px;
             color: #fff5f5;
         }
+    /* Tampilan smartphone */
+@media screen and (max-width: 600px) {
+
+    .container {
+        width: 100%;
+        margin: 0 auto;
+        padding: 15px;
+        box-sizing: border-box;
+    }
+
+    .header {
+        padding: 40px 15px;
+    }
+
+    .profile-img {
+        width: 200px;
+        height: 200px;
+        object-fit: cover;
+        object-position: center top;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    p {
+        font-size: 16px;
+    }
+
+    table {
+        width: 100%;
+        font-size: 14px;
+    }
+}
         </style>
